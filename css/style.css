@@ -1,1 +1,449 @@
 
+/* =========================================
+   A LITTLE WORLD OF NABILA
+   Soft Romantic Design
+   Created by Muhamad Aep Saepurohman
+========================================= */
+
+
+/* GOOGLE FONTS
+----------------------------------------- */
+
+:root {
+    --cream: #F5EFE7;
+    --white: #FFFFFF;
+    --pink: #E8D5D2;
+    --pink-light: #F3E6E3;
+    --brown: #8C6B68;
+    --dark: #493B38;
+    --text: #71615C;
+    --muted: #A18E87;
+
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'DM Sans', sans-serif;
+
+    --transition: all 0.4s ease;
+}
+
+
+/* RESET
+----------------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--cream);
+    color: var(--dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+
+/* MAIN CONTAINER
+----------------------------------------- */
+
+.main-container {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+
+/* HERO SECTION
+----------------------------------------- */
+
+.hero-section {
+    min-height: 100vh;
+    padding: 90px 20px 70px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(232, 213, 210, 0.45),
+            transparent 35%
+        ),
+        var(--cream);
+
+    position: relative;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+}
+
+
+/* LABEL */
+
+.hero-label,
+.section-label,
+.greeting-label {
+    display: inline-block;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+    color: var(--brown);
+
+    margin-bottom: 22px;
+}
+
+
+/* HERO TITLE */
+
+.hero-title {
+    font-family: var(--heading-font);
+
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: 500;
+
+    line-height: 1.15;
+    letter-spacing: -2px;
+
+    color: var(--dark);
+
+    margin-bottom: 12px;
+}
+
+.hero-title span {
+    color: var(--brown);
+    font-style: italic;
+}
+
+.hero-subtitle {
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 1px;
+
+    margin-bottom: 38px;
+}
+
+
+/* PHOTO CONTAINER
+----------------------------------------- */
+
+.photo-container {
+    width: 100%;
+    max-width: 320px;
+
+    margin: 0 auto 35px;
+    padding: 9px;
+
+    background: rgba(255, 255, 255, 0.75);
+
+    border: 1px solid rgba(140, 107, 104, 0.13);
+
+    border-radius: 190px 190px 18px 18px;
+
+    box-shadow:
+        0 20px 55px rgba(90, 65, 58, 0.10);
+
+    transition: var(--transition);
+}
+
+.photo-container:hover {
+    transform: translateY(-7px);
+    box-shadow:
+        0 28px 65px rgba(90, 65, 58, 0.15);
+}
+
+.nabila-photo {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 3 / 4;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 180px 180px 12px 12px;
+}
+
+
+/* GREETING
+----------------------------------------- */
+
+.greeting-content {
+    max-width: 480px;
+    margin: auto;
+}
+
+.greeting-label {
+    margin-bottom: 10px;
+    font-size: 9px;
+}
+
+.greeting-content h2 {
+    font-family: var(--heading-font);
+
+    font-size: clamp(28px, 5vw, 38px);
+    font-weight: 500;
+
+    color: var(--dark);
+}
+
+.heart {
+    color: #C58E91;
+    font-size: 28px;
+}
+
+.greeting-description {
+    font-size: 14px;
+    color: var(--text);
+
+    max-width: 370px;
+    margin: 12px auto 0;
+}
+
+
+/* MESSAGE SECTION
+----------------------------------------- */
+
+.message-section {
+    padding: 100px 20px;
+
+    background-color: var(--white);
+
+    text-align: center;
+}
+
+.message-content {
+    max-width: 620px;
+    margin: auto;
+}
+
+.message-section .section-label {
+    margin-bottom: 18px;
+}
+
+.message-section h2 {
+    font-family: var(--heading-font);
+
+    font-size: clamp(30px, 5vw, 43px);
+    font-weight: 500;
+
+    color: var(--brown);
+
+    margin-bottom: 28px;
+}
+
+
+/* MESSAGE TEXT */
+
+.message-text {
+    max-width: 520px;
+    margin: auto;
+}
+
+.message-text p {
+    font-size: 15px;
+    line-height: 2;
+
+    color: var(--text);
+
+    margin-bottom: 18px;
+}
+
+
+/* SIGNATURE */
+
+.message-signature {
+    margin-top: 45px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.message-signature span:first-child {
+    font-size: 12px;
+    color: var(--muted);
+
+    font-style: italic;
+}
+
+.message-signature h3 {
+    font-family: var(--heading-font);
+
+    font-size: 21px;
+    font-weight: 500;
+
+    color: var(--brown);
+
+    margin-top: 7px;
+}
+
+.signature-heart {
+    font-size: 25px;
+    color: #C58E91;
+
+    margin-top: 10px;
+}
+
+
+/* FOOTER
+----------------------------------------- */
+
+.footer {
+    padding: 30px 20px;
+
+    background-color: var(--cream);
+
+    text-align: center;
+}
+
+.footer p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.footer p span {
+    color: var(--brown);
+    font-weight: 700;
+}
+
+.footer-caption {
+    margin-top: 5px;
+    font-size: 10px !important;
+    letter-spacing: 0.5px;
+}
+
+
+/* ANIMATION
+----------------------------------------- */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: fadeUp 1s ease both;
+}
+
+.message-content {
+    animation: fadeUp 1s ease both;
+}
+
+
+/* TABLET
+----------------------------------------- */
+
+@media screen and (max-width: 768px) {
+
+    .hero-section {
+        padding: 75px 22px 65px;
+    }
+
+    .photo-container {
+        max-width: 285px;
+    }
+
+    .message-section {
+        padding: 80px 25px;
+    }
+
+}
+
+
+/* MOBILE
+----------------------------------------- */
+
+@media screen and (max-width: 480px) {
+
+    .hero-section {
+        min-height: auto;
+        padding: 65px 20px 75px;
+    }
+
+    .hero-title {
+        font-size: 43px;
+        letter-spacing: -1.5px;
+    }
+
+    .hero-label {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+        margin-bottom: 30px;
+    }
+
+    .photo-container {
+        max-width: 250px;
+        margin-bottom: 30px;
+    }
+
+    .greeting-content h2 {
+        font-size: 30px;
+    }
+
+    .greeting-description {
+        font-size: 13px;
+        padding: 0 8px;
+    }
+
+    .message-section {
+        padding: 70px 23px;
+    }
+
+    .message-section h2 {
+        font-size: 32px;
+    }
+
+    .message-text p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .message-signature h3 {
+        font-size: 18px;
+    }
+
+    .footer {
+        padding: 25px 15px;
+    }
+
+}
+
+
+/* ACCESSIBILITY
+----------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
